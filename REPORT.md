@@ -214,8 +214,9 @@ The finding on django-oscar is described in [findings/](findings/django-oscar-go
   downloaded: 5 min 17 s for `npm ci --omit=dev`, 9 s for the browser check, 38 s to build the shop and 40 s for the run, 6 min 44 s in all. The computer
   was fully loaded by other work, and most of the time went into unpacking Next.js. It was not timed on an idle computer.
   `docs/sample-report.html` opens without any of this.
-- **CI has not run.** The workflow file is written, but nothing was pushed, so no hosted runner has tried it. Nothing has been run on
-  macOS, where the operating system check is not available.
+- **CI had not run while this was being built**, because nothing was pushed. It first ran on GitHub on 25 December 2026, on hosted Linux and
+  Windows runners: the fast subset and the check of these documents passed on both. How its runs end now is on the repository's Actions
+  page. Nothing has been run on macOS, where the operating system check is not available.
 
 <!-- second -->
 On 2026-12-25 a reviewing session ran the fast subset on Linux (Node v22.24.0, Python 3.13.18), at commit 6146c30: 7 of 7 checks that the subset runs passed. The full run has not been repeated there.
