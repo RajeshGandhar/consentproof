@@ -1,0 +1,612 @@
+[
+  {
+    "group": "raw",
+    "label": "email as typed",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "as typed"
+  },
+  {
+    "group": "raw",
+    "label": "phone as typed",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "as typed"
+  },
+  {
+    "group": "raw",
+    "label": "name as typed",
+    "field": "name",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "full name"
+  },
+  {
+    "group": "raw",
+    "label": "email in a URL query",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "as typed > percent-encoded"
+  },
+  {
+    "group": "raw",
+    "label": "email in the Referer header",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "as typed > percent-encoded"
+  },
+  {
+    "group": "raw",
+    "label": "form body",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "country code, no +"
+  },
+  {
+    "group": "raw",
+    "label": "multipart form",
+    "field": "name",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "full name"
+  },
+  {
+    "group": "normalised",
+    "label": "email lowercase",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase"
+  },
+  {
+    "group": "normalised",
+    "label": "email without dots",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase, dots removed"
+  },
+  {
+    "group": "normalised",
+    "label": "phone +91 E.164",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "E.164 with +"
+  },
+  {
+    "group": "normalised",
+    "label": "phone 91 and no plus",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "country code, no +"
+  },
+  {
+    "group": "normalised",
+    "label": "phone 10 digits",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "10 digits"
+  },
+  {
+    "group": "normalised",
+    "label": "phone leading 0",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "leading 0"
+  },
+  {
+    "group": "normalised",
+    "label": "phone leading 0091",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "leading 00"
+  },
+  {
+    "group": "normalised",
+    "label": "phone dashes",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "spaced"
+  },
+  {
+    "group": "normalised",
+    "label": "phone brackets",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "as typed"
+  },
+  {
+    "group": "normalised",
+    "label": "phone as a JSON number",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "10 digits"
+  },
+  {
+    "group": "normalised",
+    "label": "name lowercase, joined",
+    "field": "name",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "full name"
+  },
+  {
+    "group": "normalised",
+    "label": "name reversed order",
+    "field": "name",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "full name"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA-256 email (Meta em, GA4)",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > sha256"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA-256 email, not normalised first",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "as typed > sha256"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA-256 phone 91... (Meta ph)",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "country code, no + > sha256"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA-256 phone +91... (GA4)",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "E.164 with + > sha256"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA-256 phone 10 digits",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "10 digits > sha256"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA-256 first name (Meta fn)",
+    "field": "name",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "first name > sha256"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA-256 last name (Meta ln)",
+    "field": "name",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "last name > sha256"
+  },
+  {
+    "group": "hashed",
+    "label": "MD5 email",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > md5"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA1 email",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > sha1"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA384 email",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > sha384"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA512 email",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > sha512"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA-256 in capitals",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > sha256 > uppercase hex"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA-256 of MD5",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > sha256(md5)"
+  },
+  {
+    "group": "hashed",
+    "label": "SHA-256 twice",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > sha256(sha256)"
+  },
+  {
+    "group": "hashed",
+    "label": "hash glued to a prefix",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > sha256"
+  },
+  {
+    "group": "encoded",
+    "label": "base64 email",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > base64"
+  },
+  {
+    "group": "encoded",
+    "label": "base64url of JSON",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "E.164 with + > base64"
+  },
+  {
+    "group": "encoded",
+    "label": "base64 of raw SHA-256 bytes",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > sha256 > base64"
+  },
+  {
+    "group": "encoded",
+    "label": "base64 of hex SHA-256",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > base64 > sha256"
+  },
+  {
+    "group": "encoded",
+    "label": "hex of the text",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > hex"
+  },
+  {
+    "group": "encoded",
+    "label": "percent-encoded twice",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > percent-encoded > percent-encoded"
+  },
+  {
+    "group": "encoded",
+    "label": "HTML entities",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > HTML entities"
+  },
+  {
+    "group": "encoded",
+    "label": "JSON \\u escapes",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase"
+  },
+  {
+    "group": "encoded",
+    "label": "JSON inside JSON",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase"
+  },
+  {
+    "group": "encoded",
+    "label": "JWT payload",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > base64"
+  },
+  {
+    "group": "encoded",
+    "label": "gzip body",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "as typed > gzip"
+  },
+  {
+    "group": "encoded",
+    "label": "zlib body",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "as typed > deflate"
+  },
+  {
+    "group": "encoded",
+    "label": "base64 of gzip of JSON",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > base64 > gzip > sha256"
+  },
+  {
+    "group": "encoded",
+    "label": "JSON lines (Sentry envelope)",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase"
+  },
+  {
+    "group": "partial",
+    "label": "part before the @",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "part before @"
+  },
+  {
+    "group": "partial",
+    "label": "first name only",
+    "field": "name",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "first name only"
+  },
+  {
+    "group": "partial",
+    "label": "last name only",
+    "field": "name",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "last name only"
+  },
+  {
+    "group": "partial",
+    "label": "masked email",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "masked"
+  },
+  {
+    "group": "partial",
+    "label": "masked phone, last 4",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "masked, last 4 digits"
+  },
+  {
+    "group": "partial",
+    "label": "SHA-256 cut to 16 characters",
+    "field": "email",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "lowercase > sha256, first 16 characters"
+  },
+  {
+    "group": "partial",
+    "label": "SHA-256 cut to 32 characters",
+    "field": "phone",
+    "expect": true,
+    "people": 20,
+    "found": 20,
+    "wrongPerson": 0,
+    "seenAs": "country code, no + > sha256, first 32 characters"
+  },
+  {
+    "group": "control",
+    "label": "another person's email",
+    "field": "email",
+    "expect": false,
+    "people": 20,
+    "found": 0,
+    "wrongPerson": 0,
+    "seenAs": ""
+  },
+  {
+    "group": "control",
+    "label": "another person's hash",
+    "field": "email",
+    "expect": false,
+    "people": 20,
+    "found": 0,
+    "wrongPerson": 0,
+    "seenAs": ""
+  },
+  {
+    "group": "control",
+    "label": "a longer number that contains the phone",
+    "field": "phone",
+    "expect": false,
+    "people": 20,
+    "found": 0,
+    "wrongPerson": 0,
+    "seenAs": ""
+  },
+  {
+    "group": "control",
+    "label": "four digits that are not marked as a phone",
+    "field": "phone",
+    "expect": false,
+    "people": 20,
+    "found": 0,
+    "wrongPerson": 0,
+    "seenAs": ""
+  },
+  {
+    "group": "blind spot",
+    "label": "salted SHA-256",
+    "field": "email",
+    "expect": false,
+    "people": 20,
+    "found": 0,
+    "wrongPerson": 0,
+    "seenAs": ""
+  },
+  {
+    "group": "blind spot",
+    "label": "bzip2 body",
+    "field": "email",
+    "expect": false,
+    "people": 20,
+    "found": 0,
+    "wrongPerson": 0,
+    "seenAs": ""
+  }
+]

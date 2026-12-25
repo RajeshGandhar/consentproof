@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 324" width="760" height="324" role="img" aria-labelledby="t d" font-family="system-ui, 'Segoe UI', sans-serif">
+<title id="t">Faults found, of 20</title><desc id="d">Whole tool: browser, server and queue: 20. Same, without following linked ids: 19. Same traffic, plain text search only: 11. Same tool, browser traffic only: 5.</desc>
+<rect width="760" height="324" fill="#fff"/>
+<text x="20" y="32" font-size="18" font-weight="600" fill="#191919">Looking only at the browser finds 5 of 20 faults</text>
+<text x="20" y="55" font-size="14" fill="#5e5e5e">Faults found when each is switched on alone in the demo shop</text>
+<line x1="300" x2="300" y1="78" y2="256" stroke="#9a9a9a"/><text x="300" y="274" font-size="12" text-anchor="middle" fill="#5e5e5e">0</text>
+<line x1="400" x2="400" y1="78" y2="256" stroke="#e6e6e6"/><text x="400" y="274" font-size="12" text-anchor="middle" fill="#5e5e5e">5</text>
+<line x1="500" x2="500" y1="78" y2="256" stroke="#e6e6e6"/><text x="500" y="274" font-size="12" text-anchor="middle" fill="#5e5e5e">10</text>
+<line x1="600" x2="600" y1="78" y2="256" stroke="#e6e6e6"/><text x="600" y="274" font-size="12" text-anchor="middle" fill="#5e5e5e">15</text>
+<line x1="700" x2="700" y1="78" y2="256" stroke="#e6e6e6"/><text x="700" y="274" font-size="12" text-anchor="middle" fill="#5e5e5e">20</text>
+<text x="288" y="100" font-size="14" text-anchor="end" fill="#191919">Whole tool: browser, server and queue</text><path d="M300 84h396q4 0 4 4v14q0 4 -4 4h-396z" fill="#257de0"/><text x="708" y="100" font-size="14" font-weight="600" fill="#191919">20</text>
+<text x="288" y="146" font-size="14" text-anchor="end" fill="#191919">Same, without following linked ids</text><path d="M300 130h376q4 0 4 4v14q0 4 -4 4h-376z" fill="#257de0"/><text x="688" y="146" font-size="14" font-weight="600" fill="#191919">19</text>
+<text x="288" y="192" font-size="14" text-anchor="end" fill="#191919">Same traffic, plain text search only</text><path d="M300 176h216q4 0 4 4v14q0 4 -4 4h-216z" fill="#257de0"/><text x="528" y="192" font-size="14" font-weight="600" fill="#191919">11</text>
+<text x="288" y="238" font-size="14" text-anchor="end" fill="#191919">Same tool, browser traffic only</text><path d="M300 222h96q4 0 4 4v14q0 4 -4 4h-96z" fill="#257de0"/><text x="408" y="238" font-size="14" font-weight="600" fill="#191919">5</text>
+<text x="20" y="310" font-size="12" fill="#5e5e5e">Lower bars are this tool with parts switched off, on the same recordings. They do not measure other tools.</text>
+</svg>

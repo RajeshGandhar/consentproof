@@ -1,0 +1,14 @@
+{
+ "runs": 75,
+ "requests": 20690,
+ "refusedDials": 0,
+ "canaries": 75,
+ "unanswered": 0,
+ "osSensor": {
+  "supported": true,
+  "samples": 7854,
+  "sawItsCanary": true,
+  "connectionsOutsideThisMachine": 0,
+  "outside": []
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "django-oscar": {
+  "url": "https://codeload.github.com/django-oscar/django-oscar/tar.gz/refs/tags/4.2.1",
+  "exit": 1,
+  "sourceBefore": "b74e01a14758114edfde27f15380b5b9c76ea15305afe1048a537814828ecb4b",
+  "app": "django-oscar sandbox 4.2.1 (unmodified)",
+  "requests": 50,
+  "tied": 20,
+  "serverRequestsWithPersonalData": 3,
+  "serverFields": [
+   "email",
+   "name"
+  ],
+  "canaries": {
+   "browserAnsweredLocally": true,
+   "processAnsweredLocallyAndPort25Blocked": true,
+   "bothRecorded": true
+  },
+  "outsideConnections": 0,
+  "sensorSawCanary": true,
+  "findings": [
+   {
+    "id": "CP-b941282a",
+    "vendor": "Google Analytics 4",
+    "vantage": "browser",
+    "event": "page_view",
+    "rules": [
+     "before-choice"
+    ],
+    "times": 15
+   },
+   {
+    "id": "CP-bb300ecf",
+    "vendor": "Google Analytics 4",
+    "vantage": "browser",
+    "event": "purchase",
+    "rules": [
+     "before-choice"
+    ],
+    "times": 2
+   }
+  ],
+  "sourceAfter": "b74e01a14758114edfde27f15380b5b9c76ea15305afe1048a537814828ecb4b",
+  "unchanged": true
+ },
+ "wagtail-bakery": {
+  "url": "https://codeload.github.com/wagtail/bakerydemo/tar.gz/2d39302082d517e133d565db0272f2616c32e123",
+  "exit": 0,
+  "sourceBefore": "551ef90093b8dcc6c11814d2ef8c656a74328b02922718a5245672d3bd4c6954",
+  "app": "Wagtail bakery demo (unmodified)",
+  "requests": 2,
+  "tied": 2,
+  "serverRequestsWithPersonalData": 2,
+  "serverFields": [
+   "email",
+   "name",
+   "phone"
+  ],
+  "canaries": {
+   "browserAnsweredLocally": true,
+   "processAnsweredLocallyAndPort25Blocked": true,
+   "bothRecorded": true
+  },
+  "outsideConnections": 0,
+  "sensorSawCanary": true,
+  "findings": [],
+  "sourceAfter": "551ef90093b8dcc6c11814d2ef8c656a74328b02922718a5245672d3bd4c6954",
+  "unchanged": true
+ }
+}

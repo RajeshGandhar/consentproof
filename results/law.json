@@ -1,0 +1,144 @@
+{
+  "quotes": [
+    {
+      "id": "act-2-t",
+      "ref": "Section 2(t)",
+      "page": 3,
+      "ok": true
+    },
+    {
+      "id": "act-4-1",
+      "ref": "Section 4(1)",
+      "page": 4,
+      "ok": true
+    },
+    {
+      "id": "act-5-1-i",
+      "ref": "Section 5(1)(i)",
+      "page": 4,
+      "ok": true
+    },
+    {
+      "id": "act-6-1",
+      "ref": "Section 6(1)",
+      "page": 5,
+      "ok": true
+    },
+    {
+      "id": "act-6-4",
+      "ref": "Section 6(4)",
+      "page": 5,
+      "ok": true
+    },
+    {
+      "id": "act-6-5",
+      "ref": "Section 6(5)",
+      "page": 5,
+      "ok": true
+    },
+    {
+      "id": "act-6-6",
+      "ref": "Section 6(6)",
+      "page": 5,
+      "ok": true
+    },
+    {
+      "id": "act-8-1",
+      "ref": "Section 8(1)",
+      "page": 7,
+      "ok": true
+    },
+    {
+      "id": "act-8-7-b",
+      "ref": "Section 8(7)(b)",
+      "page": 8,
+      "ok": true
+    },
+    {
+      "id": "act-9-1",
+      "ref": "Section 9(1)",
+      "page": 8,
+      "ok": true
+    },
+    {
+      "id": "difficulties-2-i",
+      "ref": "Paragraph 2(i)",
+      "page": 3,
+      "ok": true
+    },
+    {
+      "id": "act-9-3",
+      "ref": "Section 9(3)",
+      "page": 8,
+      "ok": true
+    },
+    {
+      "id": "act-12-3",
+      "ref": "Section 12(3)",
+      "page": 10,
+      "ok": true
+    },
+    {
+      "id": "rule-3-b-i",
+      "ref": "Rule 3(b)(i)",
+      "page": 24,
+      "ok": true
+    },
+    {
+      "id": "rule-8-3",
+      "ref": "Rule 8(3)",
+      "page": 27,
+      "ok": true
+    },
+    {
+      "id": "rule-10-1",
+      "ref": "Rule 10(1)",
+      "page": 27,
+      "ok": true
+    },
+    {
+      "id": "commencement-c",
+      "ref": "Clause (c)",
+      "page": 2,
+      "ok": true
+    }
+  ],
+  "links": [
+    {
+      "id": "act",
+      "url": "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf",
+      "stored": true,
+      "live": "not tried"
+    },
+    {
+      "id": "rules",
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+      "stored": true,
+      "live": "not tried"
+    },
+    {
+      "id": "commencement",
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf",
+      "stored": true,
+      "live": "not tried"
+    },
+    {
+      "id": "corrigenda",
+      "url": "https://www.meity.gov.in/static/uploads/2025/12/3c7ebbae0e5456f493f486e6845df86b.pdf",
+      "stored": true,
+      "live": "not tried"
+    },
+    {
+      "id": "difficulties",
+      "url": "https://www.meity.gov.in/static/uploads/2026/10/daf495a7b5798a3dfa72a944b51fc176.pdf",
+      "stored": true,
+      "live": "not tried"
+    }
+  ],
+  "reports": {
+    "files": 28,
+    "referencesShown": 95,
+    "differentReferences": 13,
+    "bad": []
+  }
+}

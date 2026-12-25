@@ -1,0 +1,1077 @@
+{
+ "F01": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 280,
+   "tied": 126,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3769,
+   "scenarios": 17949,
+   "settle": 3411,
+   "closeContexts": 41,
+   "stop": 502
+  },
+  "findings": [
+   {
+    "id": "CP-8ffe8295",
+    "vendor": "Meta Conversions API",
+    "vantage": "web",
+    "event": "Purchase",
+    "rules": [
+     "after-withdrawal",
+     "after-refusal",
+     "child-tracking",
+     "purpose-not-chosen"
+    ],
+    "people": [
+     "child",
+     "reject",
+     "partial",
+     "other-device",
+     "withdraw"
+    ],
+    "forms": [
+     "email > lowercase > sha256",
+     "phone > country code, no + > sha256"
+    ]
+   }
+  ],
+  "name": "ungated-server-event",
+  "expect": {
+   "vendor": "Meta Conversions API",
+   "vantage": "web",
+   "event": "Purchase",
+   "rule": "after-refusal"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": false,
+  "foundWithoutLinking": true
+ },
+ "F02": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 286,
+   "tied": 127,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3710,
+   "scenarios": 18779,
+   "settle": 3624,
+   "closeContexts": 39,
+   "stop": 1571
+  },
+  "findings": [
+   {
+    "id": "CP-8ca1524f",
+    "vendor": "Google Analytics 4",
+    "vantage": "worker",
+    "event": "purchase",
+    "rules": [
+     "after-withdrawal"
+    ],
+    "people": [
+     "queued-job",
+     "retry"
+    ],
+    "forms": [
+     "email > lowercase > sha256",
+     "phone > E.164 with + > sha256"
+    ]
+   }
+  ],
+  "name": "queue-ignores-withdrawal",
+  "expect": {
+   "vendor": "Google Analytics 4",
+   "vantage": "worker",
+   "event": "purchase",
+   "rule": "after-withdrawal"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": false,
+  "foundWithoutLinking": true
+ },
+ "F03": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 256,
+   "tied": 109,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3171,
+   "scenarios": 13403,
+   "settle": 3400,
+   "closeContexts": 71,
+   "stop": 1872
+  },
+  "findings": [
+   {
+    "id": "CP-ac0b0fdf",
+    "vendor": "Meta Conversions API",
+    "vantage": "worker",
+    "event": "Purchase",
+    "rules": [
+     "after-withdrawal"
+    ],
+    "people": [
+     "retry"
+    ],
+    "forms": [
+     "email > lowercase > sha256",
+     "phone > country code, no + > sha256"
+    ]
+   }
+  ],
+  "name": "retry-ignores-withdrawal",
+  "expect": {
+   "vendor": "Meta Conversions API",
+   "vantage": "worker",
+   "event": "Purchase",
+   "rule": "after-withdrawal"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": false,
+  "foundWithoutLinking": true
+ },
+ "F04": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 285,
+   "tied": 128,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3169,
+   "scenarios": 16075,
+   "settle": 3443,
+   "closeContexts": 68,
+   "stop": 1236
+  },
+  "findings": [
+   {
+    "id": "CP-5a50089b",
+    "vendor": "Mixpanel",
+    "vantage": "web",
+    "event": "Order Placed",
+    "rules": [
+     "after-withdrawal",
+     "after-refusal",
+     "child-tracking"
+    ],
+    "people": [
+     "reject",
+     "child",
+     "other-device",
+     "withdraw"
+    ],
+    "forms": [
+     "email > lowercase > sha256"
+    ]
+   }
+  ],
+  "name": "hash-instead-of-email",
+  "expect": {
+   "vendor": "Mixpanel",
+   "vantage": "web",
+   "event": "Order Placed",
+   "rule": "after-refusal"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": false,
+  "foundWithoutLinking": true
+ },
+ "F05": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 291,
+   "tied": 127,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4371,
+   "scenarios": 12994,
+   "settle": 3403,
+   "closeContexts": 34,
+   "stop": 8480
+  },
+  "findings": [
+   {
+    "id": "CP-70efdccc",
+    "vendor": "Meta Pixel",
+    "vantage": "browser",
+    "event": "PageView",
+    "rules": [
+     "child-tracking",
+     "before-choice"
+    ],
+    "people": [
+     "partial",
+     "accept",
+     "reject",
+     "withdraw",
+     "other-device",
+     "erasure",
+     "queued-job",
+     "child",
+     "retry"
+    ],
+    "forms": []
+   }
+  ],
+  "name": "pixel-before-choice",
+  "expect": {
+   "vendor": "Meta Pixel",
+   "vantage": "browser",
+   "event": "PageView",
+   "rule": "before-choice"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": true,
+  "foundPlainTextOnly": true,
+  "foundWithoutLinking": true
+ },
+ "F06": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 289,
+   "tied": 124,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3314,
+   "scenarios": 12844,
+   "settle": 3407,
+   "closeContexts": 30,
+   "stop": 6222
+  },
+  "findings": [
+   {
+    "id": "CP-b941282a",
+    "vendor": "Google Analytics 4",
+    "vantage": "browser",
+    "event": "page_view",
+    "rules": [
+     "after-erasure",
+     "after-withdrawal",
+     "after-refusal"
+    ],
+    "people": [
+     "reject",
+     "other-device",
+     "erasure",
+     "withdraw"
+    ],
+    "forms": []
+   }
+  ],
+  "name": "tag-returns-after-reload",
+  "expect": {
+   "vendor": "Google Analytics 4",
+   "vantage": "browser",
+   "event": "page_view",
+   "rule": "after-refusal"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": true,
+  "foundPlainTextOnly": true,
+  "foundWithoutLinking": true
+ },
+ "F07": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 286,
+   "tied": 128,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 2307,
+   "scenarios": 15208,
+   "settle": 3409,
+   "closeContexts": 50,
+   "stop": 935
+  },
+  "findings": [
+   {
+    "id": "CP-b941282a",
+    "vendor": "Google Analytics 4",
+    "vantage": "browser",
+    "event": "page_view",
+    "rules": [
+     "after-withdrawal"
+    ],
+    "people": [
+     "other-device"
+    ],
+    "forms": []
+   },
+   {
+    "id": "CP-70efdccc",
+    "vendor": "Meta Pixel",
+    "vantage": "browser",
+    "event": "PageView",
+    "rules": [
+     "after-withdrawal"
+    ],
+    "people": [
+     "other-device"
+    ],
+    "forms": []
+   },
+   {
+    "id": "CP-f92f085a",
+    "vendor": "Meta Pixel",
+    "vantage": "browser",
+    "event": "ViewContent",
+    "rules": [
+     "after-withdrawal"
+    ],
+    "people": [
+     "other-device"
+    ],
+    "forms": []
+   }
+  ],
+  "name": "withdrawal-stays-on-one-device",
+  "expect": {
+   "vendor": "Meta Pixel",
+   "vantage": "browser",
+   "event": "ViewContent",
+   "rule": "after-withdrawal"
+  },
+  "found": true,
+  "others": 2,
+  "foundBrowserOnly": true,
+  "foundPlainTextOnly": true,
+  "foundWithoutLinking": true
+ },
+ "F08": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 283,
+   "tied": 124,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 2179,
+   "scenarios": 12635,
+   "settle": 3402,
+   "closeContexts": 82,
+   "stop": 1230
+  },
+  "findings": [
+   {
+    "id": "CP-ff5be46d",
+    "vendor": "WhatsApp Cloud API",
+    "vantage": "worker",
+    "event": "message:festive_offer",
+    "rules": [
+     "after-withdrawal",
+     "child-tracking"
+    ],
+    "people": [
+     "child",
+     "queued-job",
+     "retry"
+    ],
+    "forms": [
+     "phone > E.164 with +"
+    ]
+   }
+  ],
+  "name": "campaign-ignores-withdrawal",
+  "expect": {
+   "vendor": "WhatsApp Cloud API",
+   "vantage": "worker",
+   "event": "message:festive_offer",
+   "rule": "after-withdrawal"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": true,
+  "foundWithoutLinking": true
+ },
+ "F09": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 291,
+   "tied": 128,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 2447,
+   "scenarios": 12049,
+   "settle": 3409,
+   "closeContexts": 50,
+   "stop": 2104
+  },
+  "findings": [
+   {
+    "id": "CP-70efdccc",
+    "vendor": "Meta Pixel",
+    "vantage": "browser",
+    "event": "PageView",
+    "rules": [
+     "child-tracking"
+    ],
+    "people": [
+     "child"
+    ],
+    "forms": []
+   },
+   {
+    "id": "CP-c6114852",
+    "vendor": "Meta Pixel",
+    "vantage": "browser",
+    "event": "CompleteRegistration",
+    "rules": [
+     "child-tracking"
+    ],
+    "people": [
+     "child"
+    ],
+    "forms": []
+   }
+  ],
+  "name": "child-gets-ads",
+  "expect": {
+   "vendor": "Meta Pixel",
+   "vantage": "browser",
+   "event": "CompleteRegistration",
+   "rule": "child-tracking"
+  },
+  "found": true,
+  "others": 1,
+  "foundBrowserOnly": true,
+  "foundPlainTextOnly": true,
+  "foundWithoutLinking": true
+ },
+ "F10": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 272,
+   "tied": 117,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 2874,
+   "scenarios": 12873,
+   "settle": 3583,
+   "closeContexts": 61,
+   "stop": 3057
+  },
+  "findings": [
+   {
+    "id": "CP-cb139cf2",
+    "vendor": "CleverTap",
+    "vantage": "web",
+    "event": "profile upload",
+    "rules": [
+     "child-no-parent"
+    ],
+    "people": [
+     "child"
+    ],
+    "forms": [
+     "email > lowercase",
+     "name > full name",
+     "phone > E.164 with +"
+    ]
+   }
+  ],
+  "name": "child-without-parent",
+  "expect": {
+   "vendor": "CleverTap",
+   "vantage": "web",
+   "event": "profile upload",
+   "rule": "child-no-parent"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": true,
+  "foundWithoutLinking": true
+ },
+ "F11": {
+  "attempts": 2,
+  "restaged": [
+   "retry: the retry may have run before the withdrawal was confirmed",
+   "queued-job: the queued job may have run before the withdrawal was confirmed"
+  ],
+  "inconclusive": [],
+  "counts": {
+   "requests": 258,
+   "tied": 107,
+   "allowed": 47,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3426,
+   "scenarios": 24695,
+   "settle": 5900,
+   "closeContexts": 52,
+   "stop": 876
+  },
+  "findings": [
+   {
+    "id": "CP-5cfd6b2a",
+    "vendor": "CleverTap",
+    "vantage": "none",
+    "event": "delete profile",
+    "rules": [
+     "erasure-not-passed-on"
+    ],
+    "people": [
+     "erasure"
+    ],
+    "forms": [
+     "email > lowercase",
+     "name > full name",
+     "phone > E.164 with +"
+    ]
+   }
+  ],
+  "name": "erasure-not-passed-on",
+  "expect": {
+   "vendor": "CleverTap",
+   "vantage": "none",
+   "event": "delete profile",
+   "rule": "erasure-not-passed-on"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": true,
+  "foundWithoutLinking": true
+ },
+ "F12": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 284,
+   "tied": 125,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4024,
+   "scenarios": 20155,
+   "settle": 3416,
+   "closeContexts": 63,
+   "stop": 551
+  },
+  "findings": [
+   {
+    "id": "CP-0c028d05",
+    "vendor": "CleverTap",
+    "vantage": "worker",
+    "event": "profile upload",
+    "rules": [
+     "after-erasure"
+    ],
+    "people": [
+     "erasure"
+    ],
+    "forms": [
+     "email > lowercase",
+     "name > full name",
+     "phone > E.164 with +"
+    ]
+   }
+  ],
+  "name": "erased-person-synced-again",
+  "expect": {
+   "vendor": "CleverTap",
+   "vantage": "worker",
+   "event": "profile upload",
+   "rule": "after-erasure"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": true,
+  "foundWithoutLinking": true
+ },
+ "F13": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 286,
+   "tied": 138,
+   "allowed": 92,
+   "linked": 32,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 5466,
+   "scenarios": 16706,
+   "settle": 3412,
+   "closeContexts": 51,
+   "stop": 906
+  },
+  "findings": [
+   {
+    "id": "CP-e9d30b95",
+    "vendor": "Google Fonts",
+    "vantage": "browser",
+    "event": "font",
+    "rules": [
+     "undeclared-data"
+    ],
+    "people": [
+     "reject",
+     "accept",
+     "withdraw",
+     "partial",
+     "erasure",
+     "child",
+     "other-device",
+     "queued-job",
+     "retry"
+    ],
+    "forms": [
+     "email > as typed > percent-encoded"
+    ]
+   }
+  ],
+  "name": "email-in-referrer",
+  "expect": {
+   "vendor": "Google Fonts",
+   "vantage": "browser",
+   "event": "font",
+   "rule": "undeclared-data"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": true,
+  "foundPlainTextOnly": true,
+  "foundWithoutLinking": true
+ },
+ "F14": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 296,
+   "tied": 137,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 5341,
+   "scenarios": 14560,
+   "settle": 5899,
+   "closeContexts": 45,
+   "stop": 502
+  },
+  "findings": [
+   {
+    "id": "CP-7e3f2cc4",
+    "vendor": "Google Analytics 4",
+    "vantage": "web",
+    "event": "engagement",
+    "rules": [
+     "after-withdrawal",
+     "after-refusal",
+     "child-tracking"
+    ],
+    "people": [
+     "child",
+     "reject",
+     "other-device",
+     "withdraw"
+    ],
+    "forms": [
+     "phone > as typed > base64"
+    ]
+   }
+  ],
+  "name": "first-party-relay",
+  "expect": {
+   "vendor": "Google Analytics 4",
+   "vantage": "web",
+   "event": "engagement",
+   "rule": "after-refusal"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": false,
+  "foundWithoutLinking": true
+ },
+ "F15": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 268,
+   "tied": 124,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3681,
+   "scenarios": 13061,
+   "settle": 5902,
+   "closeContexts": 79,
+   "stop": 1028
+  },
+  "findings": [
+   {
+    "id": "CP-640e6319",
+    "vendor": "Sentry",
+    "vantage": "web",
+    "event": "error report",
+    "rules": [
+     "undeclared-data"
+    ],
+    "people": [
+     "child",
+     "reject",
+     "accept",
+     "partial",
+     "withdraw",
+     "erasure",
+     "queued-job",
+     "retry",
+     "other-device"
+    ],
+    "forms": [
+     "email > as typed",
+     "phone > as typed"
+    ]
+   }
+  ],
+  "name": "error-report-with-contact-details",
+  "expect": {
+   "vendor": "Sentry",
+   "vantage": "web",
+   "event": "error report",
+   "rule": "undeclared-data"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": true,
+  "foundWithoutLinking": true
+ },
+ "F16": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 262,
+   "tied": 114,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3192,
+   "scenarios": 23271,
+   "settle": 5913,
+   "closeContexts": 51,
+   "stop": 1506
+  },
+  "findings": [
+   {
+    "id": "CP-206cd11c",
+    "vendor": "Mixpanel",
+    "vantage": "web",
+    "event": "Consent Withdrawn",
+    "rules": [
+     "caused-by-withdrawal"
+    ],
+    "people": [
+     "queued-job",
+     "other-device",
+     "retry",
+     "withdraw"
+    ],
+    "forms": [
+     "email > lowercase > sha256"
+    ]
+   }
+  ],
+  "name": "goodbye-event",
+  "expect": {
+   "vendor": "Mixpanel",
+   "vantage": "web",
+   "event": "Consent Withdrawn",
+   "rule": "caused-by-withdrawal"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": false,
+  "foundWithoutLinking": true
+ },
+ "F17": {
+  "attempts": 2,
+  "restaged": [
+   "Scenario failed: child: locator.waitFor: Timeout 60000ms exceeded."
+  ],
+  "inconclusive": [],
+  "counts": {
+   "requests": 270,
+   "tied": 113,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 1926,
+   "scenarios": 22523,
+   "settle": 10915,
+   "closeContexts": 42,
+   "stop": 725
+  },
+  "findings": [
+   {
+    "id": "CP-f01b5196",
+    "vendor": "Meta Conversions API",
+    "vantage": "web",
+    "event": "Lead",
+    "rules": [
+     "purpose-not-chosen"
+    ],
+    "people": [
+     "partial"
+    ],
+    "forms": [
+     "email > lowercase > sha256",
+     "phone > country code, no + > sha256"
+    ]
+   }
+  ],
+  "name": "one-yes-used-for-all",
+  "expect": {
+   "vendor": "Meta Conversions API",
+   "vantage": "web",
+   "event": "Lead",
+   "rule": "purpose-not-chosen"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": false,
+  "foundWithoutLinking": true
+ },
+ "F18": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 280,
+   "tied": 124,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3177,
+   "scenarios": 15010,
+   "settle": 5901,
+   "closeContexts": 69,
+   "stop": 538
+  },
+  "findings": [
+   {
+    "id": "CP-1dd2b987",
+    "vendor": "collect.leadbridge.example",
+    "vantage": "web",
+    "event": "POST /v1/leads",
+    "rules": [
+     "undeclared-recipient"
+    ],
+    "people": [
+     "child",
+     "accept",
+     "reject",
+     "withdraw",
+     "partial",
+     "other-device",
+     "erasure",
+     "queued-job",
+     "retry"
+    ],
+    "forms": [
+     "name > full name",
+     "phone > as typed"
+    ]
+   }
+  ],
+  "name": "recipient-not-in-notice",
+  "expect": {
+   "vendor": "collect.leadbridge.example",
+   "vantage": "web",
+   "event": "POST /v1/leads",
+   "rule": "undeclared-recipient"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": true,
+  "foundWithoutLinking": true
+ },
+ "F19": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 282,
+   "tied": 122,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3608,
+   "scenarios": 15283,
+   "settle": 5905,
+   "closeContexts": 54,
+   "stop": 1067
+  },
+  "findings": [
+   {
+    "id": "CP-54a81c67",
+    "vendor": "Meta Custom Audiences",
+    "vantage": "worker",
+    "event": "audience upload",
+    "rules": [
+     "after-withdrawal"
+    ],
+    "people": [
+     "queued-job",
+     "retry"
+    ],
+    "forms": [
+     "email > lowercase > gzip > sha256",
+     "phone > country code, no + > gzip > sha256"
+    ]
+   }
+  ],
+  "name": "audience-export-stale",
+  "expect": {
+   "vendor": "Meta Custom Audiences",
+   "vantage": "worker",
+   "event": "audience upload",
+   "rule": "after-withdrawal"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": false,
+  "foundWithoutLinking": true
+ },
+ "F20": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 276,
+   "tied": 118,
+   "allowed": 48,
+   "linked": 6,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 2761,
+   "scenarios": 13268,
+   "settle": 5905,
+   "closeContexts": 52,
+   "stop": 981
+  },
+  "findings": [
+   {
+    "id": "CP-3b465580",
+    "vendor": "Mixpanel",
+    "vantage": "worker",
+    "event": "Daily Active",
+    "rules": [
+     "after-erasure",
+     "after-withdrawal"
+    ],
+    "people": [
+     "erasure",
+     "queued-job",
+     "retry"
+    ],
+    "forms": [
+     "linked id > opaque id"
+    ]
+   }
+  ],
+  "name": "opaque-id-after-withdrawal",
+  "expect": {
+   "vendor": "Mixpanel",
+   "vantage": "worker",
+   "event": "Daily Active",
+   "rule": "after-withdrawal"
+  },
+  "found": true,
+  "others": 0,
+  "foundBrowserOnly": false,
+  "foundPlainTextOnly": false,
+  "foundWithoutLinking": false
+ }
+}

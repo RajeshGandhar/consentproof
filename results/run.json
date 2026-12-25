@@ -1,0 +1,9 @@
+{
+ "finished": "2026-12-24T22:04:10.891Z",
+ "seconds": 2293,
+ "parallel": 2,
+ "node": "v26.15.1",
+ "platform": "win32",
+ "cpus": 12,
+ "failures": []
+}

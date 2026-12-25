@@ -1,0 +1,1009 @@
+{
+ "clean-1": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 285,
+   "tied": 123,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3010,
+   "scenarios": 28518,
+   "settle": 10944,
+   "closeContexts": 127,
+   "stop": 2200
+  },
+  "findings": []
+ },
+ "clean-2": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 283,
+   "tied": 124,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4290,
+   "scenarios": 27922,
+   "settle": 10902,
+   "closeContexts": 105,
+   "stop": 3373
+  },
+  "findings": []
+ },
+ "clean-3": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 262,
+   "tied": 112,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4135,
+   "scenarios": 25139,
+   "settle": 10903,
+   "closeContexts": 91,
+   "stop": 3434
+  },
+  "findings": []
+ },
+ "clean-4": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 275,
+   "tied": 117,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3291,
+   "scenarios": 32227,
+   "settle": 10988,
+   "closeContexts": 51,
+   "stop": 1234
+  },
+  "findings": []
+ },
+ "clean-5": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 271,
+   "tied": 119,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 6215,
+   "scenarios": 25861,
+   "settle": 10904,
+   "closeContexts": 41,
+   "stop": 2717
+  },
+  "findings": []
+ },
+ "clean-6": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 279,
+   "tied": 119,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 5085,
+   "scenarios": 24937,
+   "settle": 10901,
+   "closeContexts": 78,
+   "stop": 1646
+  },
+  "findings": []
+ },
+ "clean-7": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 280,
+   "tied": 122,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3479,
+   "scenarios": 23669,
+   "settle": 11057,
+   "closeContexts": 115,
+   "stop": 3821
+  },
+  "findings": []
+ },
+ "clean-8": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 273,
+   "tied": 117,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 5471,
+   "scenarios": 29012,
+   "settle": 10982,
+   "closeContexts": 92,
+   "stop": 2814
+  },
+  "findings": []
+ },
+ "clean-9": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 261,
+   "tied": 112,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4793,
+   "scenarios": 24764,
+   "settle": 10906,
+   "closeContexts": 66,
+   "stop": 1308
+  },
+  "findings": []
+ },
+ "clean-10": {
+  "attempts": 3,
+  "restaged": [
+   "Scenario failed: partial: page.waitForURL: Timeout 60000ms exceeded.",
+   "Scenario failed: child: locator.click: Timeout 60000ms exceeded."
+  ],
+  "inconclusive": [],
+  "counts": {
+   "requests": 269,
+   "tied": 115,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4425,
+   "scenarios": 43839,
+   "settle": 20923,
+   "closeContexts": 55,
+   "stop": 2222
+  },
+  "findings": []
+ },
+ "clean-11": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 279,
+   "tied": 123,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 2
+  },
+  "ms": {
+   "start": 3517,
+   "scenarios": 34626,
+   "settle": 10925,
+   "closeContexts": 86,
+   "stop": 3642
+  },
+  "findings": []
+ },
+ "clean-12": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 271,
+   "tied": 116,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4855,
+   "scenarios": 29520,
+   "settle": 10914,
+   "closeContexts": 79,
+   "stop": 1071
+  },
+  "findings": []
+ },
+ "clean-13": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 270,
+   "tied": 117,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3674,
+   "scenarios": 42595,
+   "settle": 20919,
+   "closeContexts": 102,
+   "stop": 1280
+  },
+  "findings": []
+ },
+ "clean-14": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 272,
+   "tied": 118,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 5525,
+   "scenarios": 41557,
+   "settle": 20909,
+   "closeContexts": 72,
+   "stop": 3003
+  },
+  "findings": []
+ },
+ "clean-15": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 281,
+   "tied": 122,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 9620,
+   "scenarios": 41956,
+   "settle": 20932,
+   "closeContexts": 95,
+   "stop": 2915
+  },
+  "findings": []
+ },
+ "clean-16": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 270,
+   "tied": 115,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4236,
+   "scenarios": 42790,
+   "settle": 20909,
+   "closeContexts": 68,
+   "stop": 1661
+  },
+  "findings": []
+ },
+ "clean-17": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 276,
+   "tied": 118,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 5553,
+   "scenarios": 46856,
+   "settle": 20902,
+   "closeContexts": 36,
+   "stop": 680
+  },
+  "findings": []
+ },
+ "clean-18": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 278,
+   "tied": 120,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3880,
+   "scenarios": 41134,
+   "settle": 20926,
+   "closeContexts": 155,
+   "stop": 1709
+  },
+  "findings": []
+ },
+ "clean-19": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 286,
+   "tied": 127,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4739,
+   "scenarios": 45615,
+   "settle": 20908,
+   "closeContexts": 63,
+   "stop": 2056
+  },
+  "findings": []
+ },
+ "clean-20": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 268,
+   "tied": 117,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3210,
+   "scenarios": 44148,
+   "settle": 20972,
+   "closeContexts": 67,
+   "stop": 2682
+  },
+  "findings": []
+ },
+ "clean-21": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 276,
+   "tied": 121,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3763,
+   "scenarios": 44039,
+   "settle": 20942,
+   "closeContexts": 93,
+   "stop": 961
+  },
+  "findings": []
+ },
+ "clean-22": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 281,
+   "tied": 123,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 2613,
+   "scenarios": 48735,
+   "settle": 20906,
+   "closeContexts": 47,
+   "stop": 598
+  },
+  "findings": []
+ },
+ "clean-23": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 274,
+   "tied": 115,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 5921,
+   "scenarios": 43185,
+   "settle": 20951,
+   "closeContexts": 51,
+   "stop": 1736
+  },
+  "findings": []
+ },
+ "clean-24": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 271,
+   "tied": 117,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4866,
+   "scenarios": 47217,
+   "settle": 20959,
+   "closeContexts": 78,
+   "stop": 1881
+  },
+  "findings": []
+ },
+ "clean-25": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 286,
+   "tied": 126,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 7054,
+   "scenarios": 52962,
+   "settle": 20904,
+   "closeContexts": 28,
+   "stop": 408
+  },
+  "findings": []
+ },
+ "clean-26": {
+  "attempts": 2,
+  "restaged": [
+   "Scenario failed: child: locator.click: Timeout 60000ms exceeded."
+  ],
+  "inconclusive": [],
+  "counts": {
+   "requests": 277,
+   "tied": 119,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4961,
+   "scenarios": 44035,
+   "settle": 20904,
+   "closeContexts": 118,
+   "stop": 3039
+  },
+  "findings": []
+ },
+ "clean-27": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 279,
+   "tied": 121,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 6497,
+   "scenarios": 42425,
+   "settle": 20925,
+   "closeContexts": 65,
+   "stop": 1056
+  },
+  "findings": []
+ },
+ "clean-28": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 264,
+   "tied": 112,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4602,
+   "scenarios": 43784,
+   "settle": 20913,
+   "closeContexts": 61,
+   "stop": 518
+  },
+  "findings": []
+ },
+ "clean-29": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 276,
+   "tied": 117,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4137,
+   "scenarios": 44801,
+   "settle": 20988,
+   "closeContexts": 52,
+   "stop": 3133
+  },
+  "findings": []
+ },
+ "clean-30": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 274,
+   "tied": 114,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4365,
+   "scenarios": 43978,
+   "settle": 20934,
+   "closeContexts": 111,
+   "stop": 2016
+  },
+  "findings": []
+ },
+ "clean-31": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 283,
+   "tied": 126,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4377,
+   "scenarios": 45134,
+   "settle": 20937,
+   "closeContexts": 117,
+   "stop": 2251
+  },
+  "findings": []
+ },
+ "clean-32": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 276,
+   "tied": 117,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 5265,
+   "scenarios": 47147,
+   "settle": 20931,
+   "closeContexts": 61,
+   "stop": 3992
+  },
+  "findings": []
+ },
+ "clean-33": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 270,
+   "tied": 115,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4446,
+   "scenarios": 42572,
+   "settle": 20918,
+   "closeContexts": 132,
+   "stop": 1220
+  },
+  "findings": []
+ },
+ "clean-34": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 272,
+   "tied": 117,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 5225,
+   "scenarios": 42505,
+   "settle": 20923,
+   "closeContexts": 83,
+   "stop": 3302
+  },
+  "findings": []
+ },
+ "clean-35": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 279,
+   "tied": 119,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 5093,
+   "scenarios": 45789,
+   "settle": 20902,
+   "closeContexts": 92,
+   "stop": 3891
+  },
+  "findings": []
+ },
+ "clean-36": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 269,
+   "tied": 115,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3557,
+   "scenarios": 45445,
+   "settle": 20901,
+   "closeContexts": 57,
+   "stop": 846
+  },
+  "findings": []
+ },
+ "clean-37": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 264,
+   "tied": 114,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4356,
+   "scenarios": 41537,
+   "settle": 20900,
+   "closeContexts": 57,
+   "stop": 1343
+  },
+  "findings": []
+ },
+ "clean-38": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 286,
+   "tied": 124,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 6175,
+   "scenarios": 51624,
+   "settle": 20952,
+   "closeContexts": 100,
+   "stop": 1969
+  },
+  "findings": []
+ },
+ "clean-39": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 265,
+   "tied": 110,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 7417,
+   "scenarios": 43829,
+   "settle": 20901,
+   "closeContexts": 74,
+   "stop": 2251
+  },
+  "findings": []
+ },
+ "clean-40": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 264,
+   "tied": 111,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 6177,
+   "scenarios": 44172,
+   "settle": 20959,
+   "closeContexts": 54,
+   "stop": 2329
+  },
+  "findings": []
+ },
+ "clean-41": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 264,
+   "tied": 111,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3627,
+   "scenarios": 42609,
+   "settle": 20903,
+   "closeContexts": 100,
+   "stop": 2143
+  },
+  "findings": []
+ },
+ "clean-42": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 281,
+   "tied": 121,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3170,
+   "scenarios": 40611,
+   "settle": 20939,
+   "closeContexts": 37,
+   "stop": 3408
+  },
+  "findings": []
+ },
+ "clean-43": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 268,
+   "tied": 116,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4626,
+   "scenarios": 44770,
+   "settle": 21041,
+   "closeContexts": 165,
+   "stop": 4151
+  },
+  "findings": []
+ },
+ "clean-44": {
+  "attempts": 2,
+  "restaged": [
+   "Scenario failed: other-device: page.waitForURL: Timeout 60000ms exceeded."
+  ],
+  "inconclusive": [],
+  "counts": {
+   "requests": 273,
+   "tied": 118,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3369,
+   "scenarios": 43216,
+   "settle": 20900,
+   "closeContexts": 70,
+   "stop": 3174
+  },
+  "findings": []
+ },
+ "clean-45": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 275,
+   "tied": 118,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 3660,
+   "scenarios": 41810,
+   "settle": 20927,
+   "closeContexts": 40,
+   "stop": 1618
+  },
+  "findings": []
+ },
+ "clean-46": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 273,
+   "tied": 114,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4483,
+   "scenarios": 41309,
+   "settle": 20942,
+   "closeContexts": 38,
+   "stop": 1507
+  },
+  "findings": []
+ },
+ "clean-47": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 275,
+   "tied": 116,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4511,
+   "scenarios": 41309,
+   "settle": 20908,
+   "closeContexts": 53,
+   "stop": 966
+  },
+  "findings": []
+ },
+ "clean-48": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 278,
+   "tied": 121,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4474,
+   "scenarios": 41304,
+   "settle": 21003,
+   "closeContexts": 70,
+   "stop": 3481
+  },
+  "findings": []
+ },
+ "clean-49": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 274,
+   "tied": 119,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 4689,
+   "scenarios": 45103,
+   "settle": 20904,
+   "closeContexts": 55,
+   "stop": 922
+  },
+  "findings": []
+ },
+ "clean-50": {
+  "attempts": 1,
+  "restaged": [],
+  "inconclusive": [],
+  "counts": {
+   "requests": 281,
+   "tied": 119,
+   "allowed": 48,
+   "linked": 3,
+   "overlapping": 0
+  },
+  "ms": {
+   "start": 5324,
+   "scenarios": 46154,
+   "settle": 20916,
+   "closeContexts": 67,
+   "stop": 736
+  },
+  "findings": []
+ }
+}
