@@ -48,3 +48,5 @@ Each entry: the choice, the other options, and why.
     busy Windows computer. One helper reads programs and connections in turn from the Windows API, because the ready-made
     commands are too slow and do not give both. The cost: about 60 lines of C# inside a JavaScript file. A connection first seen
     when it is already closing has no owner in Windows, so it cannot be blamed on anyone.
+19. **INTERVIEW.md is not kept in this repository.** CLAUDE.md asks for it. It holds the owner's own notes for explaining the project,
+    and nothing the project needs, so it stays with the owner. The test of links between the documents no longer reads it.
