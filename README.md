@@ -16,6 +16,26 @@ The faults are in the demo shop in this repository, and the same author wrote th
 **Not legal advice.** Findings point to sections of India's Digital Personal Data Protection Act 2023 and Rules 2025. Most of the duties
 start on 13 May 2027.
 
+## In plain words
+
+**What it does.** ConsentProof starts a test copy of your website, acts as a visitor who clicks Accept, Reject or Withdraw, and records everything the browser and your servers send out. Then it tells you which company was sent that person's data after they had said no. The companies themselves receive nothing during the test, because local stand-ins answer in their place.
+
+**Who it is for**
+
+- Developers who added a consent banner and want to know that the whole system respects it.
+- Agencies and shops that use analytics, ad pixels or email tools.
+- Privacy and compliance teams preparing for India's DPDP Act, who need evidence they can read.
+
+**Why it is useful.** Checking the browser alone misses what servers, queues and retries send later. This tool records both sides, and its report shows the actual request, so a developer can go straight to the cause.
+
+**How to use it**
+
+1. **Look:** open the [sample report](docs/sample-report.html) after downloading the repository. Nothing to install.
+2. **Try the demo shop:** run the commands below, with and without the planted faults.
+3. **Check your own site:** write a small config file that says how your app starts and what a visitor does, then run the same command. It can also stop a CI build when it finds something.
+
+The five steps inside the tool are under [How it works](#how-it-works).
+
 ## Quick start
 
 To see what comes out, open [docs/sample-report.html](docs/sample-report.html) in a browser. It needs no installation.
