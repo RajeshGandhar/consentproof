@@ -218,7 +218,7 @@ The finding on django-oscar is described in [findings/](findings/django-oscar-go
   macOS, where the operating system check is not available.
 
 <!-- second -->
-The checks have not been repeated on a second system.
+On 2026-12-25 a reviewing session ran the fast subset on Linux (Node v22.24.0, Python 3.13.18), at commit 6146c30: 7 of 7 checks that the subset runs passed. The full run has not been repeated there.
 <!-- /second -->
 
 - **The demo shop was renamed after the full run.** The reviewing session gave the shop and its products new names. No behaviour changed, and

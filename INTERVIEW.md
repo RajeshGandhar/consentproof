@@ -63,6 +63,10 @@ naya bug: do process saath me bane toh ek ne doosre ka pipe pakad liya aur "clos
 **Bonus: tool ne koi asli bug pakda?** Haan, hamari apni demo shop me. Database lock tha, withdrawal save nahi hua, server ne 500 diya, par page ne phir bhi "Withdrawn" bol diya. Worker data bhejta
 raha. Yeh fault humne nahi daala tha. 50 clean runs dobara chalane se hi mila, isliye repeat testing zaroori hai.
 
+**Bonus 2: doosre computer pe chalaya toh kya hua?** Pehle sab kuch sirf Windows pe chala tha. Review me Linux pe chalaya toh check 5 fail ho gaya. Linux pe tool apna test connection apne hi
+process ke ek listener se karta hai, aur us connection ka doosra sira "bahar ka connection" gin liya gaya. Matlab Linux pe har run galat tareeke se "bharosa nahi kar sakte" bolta. Fix chhota tha: tool
+ab apne test connection ko dono siron se pehchanta hai, aur iska test hai. Seekh: jo code kabhi chala hi nahi, usko "kaam karta hai" mat bolo.
+
 ## Demo me live badalne wali teen cheezein
 
 1. **Fault on karo:** `node bin/consentproof.mjs run demo-shop/consentproof.config.mjs --env FAULTS=F02 --out out`. Report me worker ki request dikhao. Phir bina fault ke chalao: 0 findings.

@@ -80,7 +80,7 @@ This needs Python 3.12 or newer (on Windows the command may be `py verify.py`) a
 and the official law links. `python verify.py --fast` runs a small subset.
 
 <!-- second -->
-The checks have not been repeated on a second system.
+On 2026-12-25 a reviewing session ran the fast subset on Linux (Node v22.24.0, Python 3.13.18), at commit 6146c30: 7 of 7 checks that the subset runs passed. The full run has not been repeated there.
 <!-- /second -->
 
 ### On apps not written for this

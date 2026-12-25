@@ -1,0 +1,62 @@
+{
+ "system": "Linux",
+ "release": "6.18.44-fc-v5705",
+ "python": "3.13.18",
+ "node": "v22.24.0",
+ "commit": "6146c30e8fcd09871578e8175e1b07ee56be55a5",
+ "uncommittedChanges": [],
+ "finished": "2026-12-25",
+ "seconds": 111,
+ "subset": "fast",
+ "passed": true,
+ "checks": [
+  {
+   "check": "1",
+   "title": "Each fault found when switched on alone",
+   "measured": "3 of 3",
+   "outcome": "pass"
+  },
+  {
+   "check": "2",
+   "title": "No findings with all faults off",
+   "measured": "0 findings in 2 runs (at least 48 permitted flows seen in each)",
+   "outcome": "pass"
+  },
+  {
+   "check": "3",
+   "title": "Pairs of faults reported separately",
+   "measured": "1 of 1",
+   "outcome": "pass"
+  },
+  {
+   "check": "4",
+   "title": "Marker found in every listed encoding",
+   "measured": "55 of 55, for 20 people, 0 wrong matches",
+   "outcome": "pass"
+  },
+  {
+   "check": "5",
+   "title": "No request left the machine",
+   "measured": "canary caught in 6 of 6 runs; 1556 vendor requests, 0 not answered locally; operating system saw 0 outside connections and did see its own canary",
+   "outcome": "pass"
+  },
+  {
+   "check": "6",
+   "title": "Law references quoted and linked correctly",
+   "measured": "15 references in 5 reports, 0 wrong; 17 of 17 provisions match the Gazette PDF; live links not tried",
+   "outcome": "pass"
+  },
+  {
+   "check": "7",
+   "title": "Runs on two outside apps, code unchanged",
+   "measured": "not run in the fast subset",
+   "outcome": "not in the fast subset"
+  },
+  {
+   "check": "+",
+   "title": "Unit tests and type check",
+   "measured": "pass",
+   "outcome": "pass"
+  }
+ ]
+}
